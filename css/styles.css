@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100vw;
+  min-width: max-content;
+  height: 100vh;
+  min-height: max-content;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#content-container {
+  width: 100%;
+  height: inherit;
+  position: static;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: blueviolet;
+}
+
+#password-generator {
+  width: 500px;
+  height: 300px;
+  display: inline-flex;
+  justify-content: space-around;
+  align-content: center;
+  flex-direction: column;
+  flex-wrap: wrap;
+  color: cadetblue;
+  background-color: white;
+  outline: 1px solid gray;
+  border-radius: 2px;
+}
+
+#searchbar-container {
+  width: auto;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+#searchbar-container * {
+  margin: 0.25rem;
+}
+
+#searchbar {
+  width: 90%;
+  height: 1.5rem;
+  padding: 0.5rem;
+  border: 1px solid blueviolet;
+  border-radius: 2px;
+}
+
+#amountOfCharacters {
+  max-width: 5ch;
+}
+
+#special-buttons-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+#password-generator-buttons {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.button {
+  display: block;
+  padding: 1rem 2rem;
+  color: white;
+  background-color: blueviolet;
+  border: 1px solid gray;
+  border-radius: 2px;
+  font-size: 16px;
+  font-weight: bold;
+}

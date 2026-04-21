@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link href="/css/styles.css" type="text/css" rel="stylesheet" />
+    <script src="/js/actions.js"></script>
+  </head>
+  <body>
+    <div id="content-container">
+      <div id="password-generator">
+        <h1>Random Password Generator</h1>
+        <div id="searchbar-container">
+          <input id="searchbar" type="text" placeholder="password" />
+          <div>
+            <label for="amountOfCharacters">Amount of characters:</label>
+            <input
+              id="amountOfCharacters"
+              type="number"
+              value="12"
+              min="6"
+              max="18"
+            />
+          </div>
+          <div id="special-buttons-group">
+            <div>
+              <label for="numbers">Numbers:</label>
+              <input id="numbers" type="checkbox" />
+            </div>
+            <div>
+              <label for="symbols">Symbols:</label>
+              <input id="symbols" type="checkbox" />
+            </div>
+          </div>
+        </div>
+        <div id="password-generator-buttons">
+          <button class="button" onclick="generateRandomPassword()">
+            Generate
+          </button>
+          <button class="button" onclick="copyPassword()">Copy</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
